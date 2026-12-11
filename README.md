@@ -10,11 +10,8 @@
 
 ---
 
-> [!CAUTION]
-> # 🔴 BURAYA 1. VİDEO EKLENECEK (Kullanıcı Girişi & Online Rezervasyon Akışı)
-> ![BURAYA 1. VIDEO](https://img.shields.io/badge/BURAYA_KULLANICI_ONLINE_REZERVASYON_MP4_EKLENECEK-dc2626?style=for-the-badge)
->
-> **Nasıl eklersin?** GitHub'da repoda yeni bir Issue açma kutusuna `github-ready/sahatut-demo-1.mp4` (`6.55 MB`) dosyasını sürükleyip bırak (Issue'yu göndermene gerek yok). Oluşan `https://github.com/user-attachments/assets/...` linkini kopyalayıp bu kutunun yerine yapıştır.
+https://github.com/user-attachments/assets/8631e49e-bf58-433e-a928-70a443b1a242
+
 
 ---
 
@@ -54,11 +51,9 @@ Projeye ilk başladığımda backend tarafında PHP ile ilerlemiştim; ancak kap
 
 ## 🎬 Demo Videosu (Tesis Paneli Akışı)
 
-> [!CAUTION]
-> # 🔴 BURAYA 2. VİDEO EKLENECEK (Tesis Paneli & Manuel Rezervasyon Oluşturma)
-> ![BURAYA 2. VIDEO](https://img.shields.io/badge/BURAYA_TESIS_SAHIBI_MANUEL_REZERVASYON_MP4_EKLENECEK-dc2626?style=for-the-badge)
->
-> **Nasıl eklersin?** GitHub'da Issue açma kutusuna `github-ready/sahatut-demo-2.mp4` (`5.65 MB`) dosyasını sürükleyip bırak ve oluşan `https://github.com/user-attachments/assets/...` linkini bu kutunun yerine yapıştır.
+
+https://github.com/user-attachments/assets/787ee2fa-728f-4287-a70b-7cafc3f63b86
+
 
 ---
 
