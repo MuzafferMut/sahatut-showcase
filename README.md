@@ -1,8 +1,6 @@
 # ⚽ SahaTUT — Halı Saha Rezervasyon & Tesis Yönetim Platformu
 
-![Status](https://img.shields.io/badge/Durum-Yay%C4%B1na%20Haz%C4%B1rlanan%20Ticari%20%C3%9Cr%C3%BCn-16a34a?style=for-the-badge)
-![Source](https://img.shields.io/badge/Kaynak%20Kod-Private%20(Gizli)-334155?style=for-the-badge)
-![Backend](https://img.shields.io/badge/Java%2025%20%7C%20Spring%20Boot-Backend%20Merkezli%20Mimari-2563eb?style=for-the-badge)
+![Java 25](https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend_Merkezli-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Durum](https://img.shields.io/badge/Durum-Yay%C4%B1na_Haz%C4%B1rlan%C4%B1yor-16A34A?style=flat-square) ![Kaynak Kod](https://img.shields.io/badge/Kaynak_Kod-Private-334155?style=flat-square)
 
 **SahaTUT**, halı saha işletmeleri ile oyuncuları tek çatı altında buluşturan; saha keşfi, online slot rezervasyonu ve tesis operasyon yönetimini dijitalleştiren web platformudur.
 
@@ -10,8 +8,9 @@
 
 ---
 
-https://github.com/user-attachments/assets/8631e49e-bf58-433e-a928-70a443b1a242
+## 🎬 Demo Videosu (Oyuncu Girişi & Online Rezervasyon Akışı)
 
+https://github.com/user-attachments/assets/8631e49e-bf58-433e-a928-70a443b1a242
 
 ---
 
@@ -49,59 +48,54 @@ Projeye ilk başladığımda backend tarafında PHP ile ilerlemiştim; ancak kap
 
 ---
 
-## 🎬 Demo Videosu (Tesis Paneli Akışı)
-
+## 🎬 Demo Videosu (Tesis Paneli & Manuel Rezervasyon Akışı)
 
 https://github.com/user-attachments/assets/787ee2fa-728f-4287-a70b-7cafc3f63b86
-
 
 ---
 
 ## 📸 Ekran Görüntüleri
 
-> [!NOTE]
-> Public vitrin repona yüklerken `github-ready/screenshots/` klasörünü bu `README.md` ile aynı dizine kopyalaman yeterlidir; aşağıdaki tüm görseller otomatik olarak görüntülenecektir.
+### 1. Oyuncu Deneyimi, İnteraktif Bildirimler & Destek Sistemi
 
-### 1. Oyuncu Deneyimi, E-Posta & Hesap Güvenliği
-
-| Otomatik Rezervasyon Onay E-Postası | Üye Profili & Canlı Destek Talepleri |
+| 1. Rezervasyon Onay E-Postası Örneği | 2. Destek Talebi Sistemi (Kullanıcı Sayfası Örneği) |
 | :---: | :---: |
 | ![Rezervasyon Onay Maili](screenshots/01-rezervasyon-onay-maili.png) | ![Üye Destek Talepleri](screenshots/02-uye-destek-talepleri.png) |
-| Online rezervasyon sonrası saat, saha, kapora ve sahada ödenecek kalan tutar kırılımını ileten HTML bilgilendirme e-postası. | Oyuncu istatistikleri, yaklaşan maç özeti ve platform ekibiyle anlık mesajlaşma sunan destek talep merkezi. |
+| Kullanıcıya rezervasyon, iptal ve süreç bilgilendirmeleri otomatik olarak **interaktif E-Posta ve SMS** ile iletilir. Bu görsel, tarih, saat, saha ve ödeme kırılımını sunan örnek bir onay e-postasıdır. | Projede kullanıcıların ve tesislerin platform ekibiyle doğrudan iletişim kurabildiği dahili bir **destek talebi modülü** yer alır. Bu ekran, taleplerin açılıp takip edildiği örnek kullanıcı sayfasıdır. |
 
 <details>
-<summary><b>🔐 Aktif Oturumlar & Cihaz Güvenliği Ekranını Gör</b></summary>
+<summary><b>🔐 Ek Güvenlik Modülü: Aktif Oturumlar & Cihaz Yönetimi</b></summary>
 <br>
 
 ![Aktif Oturumlar ve Cihaz Yönetimi](screenshots/03-uye-aktif-oturumlar.png)
-*Kullanıcının hesabına bağlı cihazları, IP ve son aktiflik bilgisini görmesini ve tek tıkla uzaktan oturum kapatmasını sağlayan güvenlik ekranı.*
+*Kullanıcıların hesaplarına bağlı tüm cihaz ve oturumları izleyebilmesi, şüpheli durumlarda ise tek tıkla uzaktan oturum kapatabilmesi için geliştirilmiş hesap güvenliği modülüdür.*
 
 </details>
 
 ---
 
-### 2. Tesis Admin Paneli (İşletme Yönetimi)
+### 2. Tesis Admin Paneli (İşletme & Operasyon Yönetimi)
 
-| Canlı Rezervasyon Takvimi & Detay Yönetimi | Tesis Profili & Vitrin Galerisi |
+| 3. Örnek Rezervasyon Detay Ekranı | 4. Tesis Yönetim Ekranı |
 | :---: | :---: |
 | ![Admin Rezervasyon Detayı](screenshots/04-admin-rezervasyon-detay.png) | ![Admin Tesis Yönetimi](screenshots/05-admin-tesis-yonetimi.png) |
-| Canlı (`SSE`) senkronlu haftalık takvim üzerinde online/manuel rezervasyon detayı, rehbere/kara listeye ekleme, taşıma ve düzenleme aksiyonları. | Tesis genel bilgileri, sunulan hizmetler ve kapak fotoğrafı belirlenebilen çoklu görsel yönetimi. |
+| Tesis rezervasyon takviminde oluşturulmuş örnek bir rezervasyon detay ekranıdır. Yetkili buradan müşteri bilgilerine ulaşabilir, rezervasyonu başka saate/sahaya taşıyabilir, durum güncelleyebilir veya müşteriyi rehbere/kara listeye ekleyebilir. | Tesisin tüm kurumsal ve vitrin yönetimini detaylı şekilde yaptığı ekrandır. İşletme genel bilgileri, sunulan hizmetler, konum verileri ve oyunculara gösterilecek çoklu galeri/kapak fotoğrafları buradan yönetilir. |
 
-| Sahalar Genel Görünümü | Saha & 24 Saat Esnek Slot Özelleştirme |
+| 5. Saha Yönetim Ekranı | 6. Saha Detaylı Ayarlar Ekranı |
 | :---: | :---: |
 | ![Sahalar Genel Görünüm](screenshots/06-admin-sahalar-genel.png) | ![Saha Düzenleme ve Saatler](screenshots/07-admin-saha-duzenle.png) |
-| Tesisteki tüm sahaların (açık/kapalı, boyut, kapasite, taban ücret) tek ekranda yönetimi. | Tam/yarım saat formatı seçimi, saatlik müsaitlik açma/kapatma ve özel fiyat kuralları. |
+| Tesis bünyesindeki tüm sahaların tek merkezden detaylı olarak yönetildiği ekrandır. Yeni saha ekleme, açık/kapalı saha tipi, zemin, ölçü, kapasite ve taban fiyat gibi temel yapılandırmalar buradan kontrol edilir. | Sahanın çalışma kurallarının ve fiyat politikasının saatlik hassasiyetle düzenlendiği detaylı ayar ekranıdır. Tam/yarım saat formatı, saatlik müsaitlik kapatma/bakım ve özel saat ücreti tanımlama gibi tüm detaylı yönetim burada yapılır. |
 
-| Denetim Geçmişi (Son İşlemler) | Personel Yönetimi & PIN Güvenliği |
+| 7. Tesis Geçmişi & Son İşlemler Ekranı | 8. Personel Profilleri Yönetim Ekranı |
 | :---: | :---: |
 | ![Son İşlemler](screenshots/08-admin-son-islemler.png) | ![Personel Yönetimi](screenshots/09-admin-personel-yonetimi.png) |
-| Rezervasyon, saha ve fiyat değişikliklerini aktör ve zaman bilgisiyle takip eden filtrelenebilir işlem günlüğü. | Aynı tesis içinde yönetici/personel ayrımı ve `BCrypt` ile şifrelenmiş PIN tabanlı hızlı personel geçişi. |
+| Tesisin geriye dönük tüm operasyon geçmişini görüntüleyebildiği denetim ekranıdır. Oluşturulan, taşınan veya iptal edilen rezervasyonlar ile saha ve fiyat değişiklikleri zaman bilgisiyle şeffaf şekilde izlenir. | Birden fazla çalışanın ortak panel kullandığı tesislerde **hangi personelin hangi işlemi yaptığını takip edebilmek**, rol/yetki sınırlarını belirlemek ve personel profillerini düzenlemek için oluşturulmuş yönetim ekranıdır. |
 
 ---
 
-### 3. SahaTUT HQ (Platform Yönetim Merkezi)
+### 3. SahaTUT HQ (Merkezi Platform Yönetimi)
 
-| HQ Platform Kokpiti |
+| SahaTUT HQ Paneli (Örnek Ekran) |
 | :---: |
 | ![HQ Platform Kokpiti](screenshots/10-hq-platform-kokpiti.png) |
-| Tüm tesis ve saha ağının, günlük online rezervasyonların, platform toplam tesis bakiyesinin, öncelikli destek taleplerinin ve canlı denetim kayıtlarının izlendiği merkezi yönetim ekranı. |
+| **SahaTUT HQ**, platform genelindeki tüm tesis ve saha ağının tek merkezden yönetildiği üst yönetim katmanıdır. İşletme onayları, toplam tesis cari/bakiye takibi, kullanıcı ve tesis destek taleplerinin çözümü ile platform geneli operasyon denetimi HQ üzerinden yürütülür *(yukarıdaki görsel HQ panelden örnek bir ekrandır)*. |
